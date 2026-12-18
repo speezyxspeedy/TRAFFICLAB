@@ -1,0 +1,6 @@
+{
+  "name": "TRAFFICLAB — API Traffic Replay & Performance Testing Platform",
+  "description": "Developer-infrastructure platform for importing HTTP collections, replaying authorized API traffic, running controlled load tests, comparing responses, and generating performance reports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

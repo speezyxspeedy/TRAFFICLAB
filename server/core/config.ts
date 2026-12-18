@@ -1,0 +1,40 @@
+export const ENGINE_LIMITS = {
+  MIN_TIMEOUT_MS: 500,
+  MAX_TIMEOUT_MS: 30_000,
+  DEFAULT_TIMEOUT_MS: 10_000,
+
+  MIN_RESPONSE_BYTES: 16 * 1024,
+  MAX_RESPONSE_BYTES: 10 * 1024 * 1024,
+  DEFAULT_RESPONSE_BYTES: 2 * 1024 * 1024,
+
+  MAX_REDIRECTS: 5,
+
+  // Replay hard limits
+  MAX_REPLAY_REQUESTS: 500,
+  DEFAULT_REPLAY_MAX_REQUESTS: 100,
+  MAX_REPLAY_DELAY_MS: 10_000,
+  DEFAULT_REPLAY_DELAY_MS: 150,
+  MAX_REPLAY_CONCURRENCY: 5,
+
+  // Load test hard safety caps (never unrestricted)
+  MAX_LOAD_TOTAL_REQUESTS: 1_000,
+  DEFAULT_LOAD_TOTAL_REQUESTS: 50,
+  MAX_LOAD_CONCURRENCY: 25,
+  DEFAULT_LOAD_CONCURRENCY: 5,
+  MAX_LOAD_DURATION_SEC: 60,
+  DEFAULT_LOAD_DURATION_SEC: 20,
+  MAX_LOAD_RAMP_UP_SEC: 30,
+  DEFAULT_LOAD_RAMP_UP_SEC: 5,
+  MAX_LOAD_RPS: 50,
+} as const;
+
+export const SENSITIVE_HEADER_NAMES = new Set([
+  'authorization',
+  'proxy-authorization',
+  'cookie',
+  'set-cookie',
+  'x-api-key',
+  'x-auth-token',
+  'x-access-token',
+  'api-key',
+]);
